@@ -1,0 +1,38 @@
+body{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height: 100vh;
+  background: purple;
+  flex-direction:column;
+  gap: 20px;
+}
+#text-input{
+  outline: none;
+  width:50%;
+  border-radius: 10px;
+  padding:10px;
+  border: none;
+}
+#check-btn{
+  padding:10px;
+  border:none;
+  border-radius: 10px;
+  cursor:pointer;
+text-transform: capitalize;
+}
+.layout{
+width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+#result{
+border: 2px dashed red;
+border-radius: 5px;
+padding: 10px;
+display:none;
+}
+h1{
+color: palegoldenrod;
+}
